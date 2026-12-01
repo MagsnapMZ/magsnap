@@ -37,6 +37,15 @@ The Complete Kit is live on Kickstarter — Early Bird $99, Complete Kit $139. F
 
 Camera, mic, light, and more — anything magnetic or iron/steel clicks onto the bridge magnet. See the full system in [`MAGSNAP_SOURCE_OF_TRUTH.md`](MAGSNAP_SOURCE_OF_TRUTH.md).
 
+## Videos
+
+Real footage — click a thumbnail to watch.
+
+| | | |
+|---|---|---|
+| [![The glasses from the future](https://img.youtube.com/vi/7b_wYA0vSBs/hqdefault.jpg)](https://youtube.com/shorts/7b_wYA0vSBs)<br>The glasses from the future | [![Built for vloggers](https://img.youtube.com/vi/jUkAXkq2LVs/hqdefault.jpg)](https://youtube.com/shorts/jUkAXkq2LVs)<br>Built for vloggers | [![Unlimited. Open magnetic system](https://img.youtube.com/vi/PT0iLds0A9s/hqdefault.jpg)](https://youtube.com/shorts/PT0iLds0A9s)<br>Unlimited. Open magnetic system |
+| [![Built for kitesurfers](https://img.youtube.com/vi/Iql17bvQ1sk/hqdefault.jpg)](https://youtube.com/shorts/Iql17bvQ1sk)<br>Built for kitesurfers | [![Tested in real environments](https://img.youtube.com/vi/pGg-llX8FH4/hqdefault.jpg)](https://youtube.com/shorts/pGg-llX8FH4)<br>Tested in real environments | [![EP103: Crowdfunding Stories I](https://img.youtube.com/vi/ZC6Zxj8vyK0/hqdefault.jpg)](https://www.youtube.com/watch?v=ZC6Zxj8vyK0)<br>EP103: Crowdfunding Stories I — MZ in Vietnam |
+
 ## What's in this repo
 
 - `index.html` — mobile-first website prototype for MagSnap.

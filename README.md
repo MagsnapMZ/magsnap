@@ -37,6 +37,30 @@ The Complete Kit is live on Kickstarter — Early Bird $99, Complete Kit $139. F
 
 Camera, mic, light, and more — anything magnetic or iron/steel clicks onto the bridge magnet. See the full system in [`MAGSNAP_SOURCE_OF_TRUTH.md`](MAGSNAP_SOURCE_OF_TRUTH.md).
 
+## Photos
+
+### The frames, up close
+
+Exact renders of the three frames, drawn from the factory drawings.
+
+| Model A (S4945) | Model B (S4962) | Model C (S4961) |
+|---|---|---|
+| ![Model A — exact render](assets/site/frames/strict/S4945-strict.png) | ![Model B — exact render](assets/site/frames/strict/S4962-strict.png) | ![Model C — exact render](assets/site/frames/strict/S4961-strict.png) |
+| Tall square | Flat-top square | Round |
+
+### What snaps on
+
+| | | |
+|---|---|---|
+| ![DJI Osmo Nano](assets/site/accessories/osmo-nano.jpg)<br>DJI Osmo Nano | ![Insta360 GO 3S](assets/site/accessories/go3s.jpg)<br>Insta360 GO 3S | ![DJI Mic Mini](assets/site/accessories/mic-mini.jpg)<br>DJI Mic Mini |
+| ![Round disc light](assets/site/accessories/light-round-disc.jpg)<br>Round disc light — bridge top | ![Strip light](assets/site/accessories/light-strip-magnetic.jpg)<br>Strip light — temple | ![318 walkie-talkie](assets/site/accessories/walkie-318b.jpg)<br>318 walkie-talkie |
+
+### Real glasses, real light
+
+![MagSnap glasses in daylight](assets/site/real-glasses-ref.jpg)
+
+The frame, the bridge magnet, and the mirrored lenses as they actually look, worn in daylight.
+
 ## Videos
 
 Real footage — click a thumbnail to watch.

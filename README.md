@@ -2,19 +2,19 @@
   <img src="assets/site/panda-logo.jpg" alt="MagSnap panda" width="120">
 </p>
 
-# MAGSNAP
+# MAGSNAP — EDC GLASSES
 
-<p align="center"><strong>Sunglasses your camera snaps onto.</strong><br>The open magnetic platform for your head.</p>
+<p align="center"><strong>EDC glasses your camera snaps onto.</strong><br>Carry less. Capture more. The open magnetic platform for your head.</p>
 
 <p align="center">
   <a href="https://magsnap.me">Website</a> ·
   <a href="https://www.kickstarter.com/projects/magsnap/magsnap-magnetic-tactical-sunglasses">Kickstarter — live now</a> ·
-  <a href="https://www.instagram.com/magsnapme/">Instagram @MagSnapMe</a>
+  <a href="https://www.instagram.com/mzmagsnap/">Instagram @mzmagsnap</a>
 </p>
 
 ![MagSnap hero — kitesurfing with the camera snapped on](assets/site/hero-kitesurf.jpg)
 
-MagSnap is a modular magnetic eyewear platform. Your DJI Osmo Nano or Insta360 GO 3 / GO 3S snaps straight onto the frame with its own magnet — no adapter, no strap, no helmet mount. Hands-free POV, straight from your face.
+Your EDC already has a dozen gadgets. MagSnap is the one you wear — the first EDC glasses, born in kitesurfing, built for your EDC. Your DJI Osmo Nano or Insta360 GO 3 / GO 3S snaps straight onto the frame with its own magnet — no adapter, no strap, no helmet mount. Hands-free POV, straight from your face.
 
 Lenses are replaceable, like normal sunglasses lenses. The magnet is for your gear, not for the lenses.
 
@@ -31,7 +31,7 @@ The Complete Kit is live on Kickstarter — Early Bird $99, Complete Kit $139. F
 | ![Model A](assets/site/frames/frame-a-black.png) | ![Model B](assets/site/frames/frame-b-black.png) | ![Model C](assets/site/frames/frame-c-black.jpg) |
 | Tall square | Flat-top square | Round |
 
-## Snap your gear on
+## The EDC System — snap your gear on
 
 ![Camera snaps onto the bridge magnet](assets/site/native-mount-poster.jpg)
 
@@ -67,8 +67,9 @@ Real footage — click a thumbnail to watch.
 
 | | | |
 |---|---|---|
-| [![The glasses from the future](https://img.youtube.com/vi/7b_wYA0vSBs/hqdefault.jpg)](https://youtube.com/shorts/7b_wYA0vSBs)<br>The glasses from the future | [![Built for vloggers](https://img.youtube.com/vi/jUkAXkq2LVs/hqdefault.jpg)](https://youtube.com/shorts/jUkAXkq2LVs)<br>Built for vloggers | [![Unlimited. Open magnetic system](https://img.youtube.com/vi/PT0iLds0A9s/hqdefault.jpg)](https://youtube.com/shorts/PT0iLds0A9s)<br>Unlimited. Open magnetic system |
-| [![Built for kitesurfers](https://img.youtube.com/vi/Iql17bvQ1sk/hqdefault.jpg)](https://youtube.com/shorts/Iql17bvQ1sk)<br>Built for kitesurfers | [![Tested in real environments](https://img.youtube.com/vi/pGg-llX8FH4/hqdefault.jpg)](https://youtube.com/shorts/pGg-llX8FH4)<br>Tested in real environments | [![EP103: Crowdfunding Stories I](https://img.youtube.com/vi/ZC6Zxj8vyK0/hqdefault.jpg)](https://www.youtube.com/watch?v=ZC6Zxj8vyK0)<br>EP103: Crowdfunding Stories I — MZ in Vietnam |
+| [![EDC Eyewear — the one you wear](https://img.youtube.com/vi/QbAD937X6_k/hqdefault.jpg)](https://youtube.com/shorts/QbAD937X6_k)<br>EDC Eyewear — the one you wear | [![The glasses from the future](https://img.youtube.com/vi/7b_wYA0vSBs/hqdefault.jpg)](https://youtube.com/shorts/7b_wYA0vSBs)<br>The glasses from the future | [![Built for vloggers](https://img.youtube.com/vi/jUkAXkq2LVs/hqdefault.jpg)](https://youtube.com/shorts/jUkAXkq2LVs)<br>Built for vloggers |
+| [![Unlimited. Open magnetic system](https://img.youtube.com/vi/PT0iLds0A9s/hqdefault.jpg)](https://youtube.com/shorts/PT0iLds0A9s)<br>Unlimited. Open magnetic system | [![Built for kitesurfers](https://img.youtube.com/vi/Iql17bvQ1sk/hqdefault.jpg)](https://youtube.com/shorts/Iql17bvQ1sk)<br>Built for kitesurfers | [![Tested in real environments](https://img.youtube.com/vi/pGg-llX8FH4/hqdefault.jpg)](https://youtube.com/shorts/pGg-llX8FH4)<br>Tested in real environments |
+| [![EP103: Crowdfunding Stories I](https://img.youtube.com/vi/ZC6Zxj8vyK0/hqdefault.jpg)](https://www.youtube.com/watch?v=ZC6Zxj8vyK0)<br>EP103: Crowdfunding Stories I — MZ in Vietnam | [![EP104: Dreams](https://img.youtube.com/vi/JY4rdpnqU-U/hqdefault.jpg)](https://youtube.com/shorts/JY4rdpnqU-U)<br>EP104: Dreams — MZ in Vietnam | |
 
 ## What's in this repo
 
@@ -90,7 +91,7 @@ Want to build for MagSnap? Open an issue — or check out our Apple Watch AI com
 
 - Website / store: [magsnap.me](https://magsnap.me)
 - Kickstarter: [MagSnap Magnetic Tactical Sunglasses](https://www.kickstarter.com/projects/magsnap/magsnap-magnetic-tactical-sunglasses)
-- Instagram: [@MagSnapMe](https://www.instagram.com/magsnapme/)
+- Instagram: [@mzmagsnap](https://www.instagram.com/mzmagsnap/)
 
 ## License
 

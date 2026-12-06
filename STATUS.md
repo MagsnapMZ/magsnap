@@ -24,7 +24,7 @@
 - Issue #15 网站标头+标语设计稿确认
 
 ## 已完成（近期）
-- 2026-12-06 无标白牌（MZ 08:09 拍板，Issue #26）：代理邀请全图 + 政策单独版第 1 条已改成下一批无标口径（本批带金色熊猫小 logo）；跟进话术模板已加白牌口径；另修了政策图画布裁切旧问题 — Muse 2026-12-06
+- 2026-12-06 无标白牌（MZ 08:44 最终裁决，Issue #26 08:09 版作废）：代理邀请全图 + 政策单独版第 1 条现行口径为「No logo on the frame — sell it under your own name.」+ 免费 logo 贴纸 + 免费 logo 刀旗 + 「Your own ideas are welcome — we support customization.」；图上和跟进话术里都不提本批金色熊猫小标；另修了政策图画布裁切旧问题 — Muse 2026-12-06
 - 2026-12-05 品牌故事 slogan 已放进代理邀请图（EDC 照片下两句：Magnets only. Nothing electric. / A kitesurfer traveling the world made these EDC glasses for himself.，风冲版）— Muse 2026-12-05
 - 2026-12-05 政策稿和 Dealers 页已按展示组/90天回收口径更新（7 语上线，公开页无批发价）；已报价不变 — Grok
 - 2026-12-05 代理政策更新（MZ 16:26 拍板）：展示组 = 甲乙丙三款各 1 副（S4945/S4962/S4961）进一家店，2000 副约 700 组 = 700 家店目标；展示样 90 天卖不动原价回收（代理兜底）；不搞限量 500 组，第一步 100 个代理商；密度逻辑：大代理一国 3~5 个打底、小店展示组加密 — Muse 2026-12-05

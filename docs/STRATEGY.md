@@ -13,7 +13,11 @@ MagSnap EDC Glasses are magnetic-mount glasses. A camera or other small gear sna
 
 ## White label
 
-The point is to support a shop or club's own logo. Dealers can sell the glasses under their own brand. A small MagSnap mark on the kraft-paper box can be covered with tape or a sticker and replaced with their own.
+The point is to support a shop or club's own logo. Dealers can sell the glasses under their own brand. Frames are unbranded. A small MagSnap mark on the kraft-paper box can be covered with tape or a sticker and replaced with their own.
+
+Dealers get free logo stickers and a partner plaque, engraved with their name plus “Official MagSnap Founder Partner”. There is no number on the plaque.
+
+If they have no website, we build their own store, free. The store is opened in the dealer’s name and handed over; they pay their own Shopify plan.
 
 ## Public dealer terms
 
@@ -32,7 +36,7 @@ Retail customers pay the retail price for a single pair. The dealer set price is
 
 ## Dealer support pack
 
-Dealers get more than the goods: ready-to-use copy, pricing guidance (MSRP / MAP), step-by-step selling help, and help with an online store and SEO. Details go in the invitation image and the contract.
+Dealers get more than the goods: free logo stickers, a partner plaque with their name, a free own-brand store if they have no website, ready-to-use copy, pricing guidance (MSRP / MAP), step-by-step selling help, and help with SEO. Details go in the invitation image and the contract.
 
 ## Sales flow
 

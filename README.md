@@ -73,6 +73,9 @@ Real footage — click a thumbnail to watch.
 
 ## What's in this repo
 
+- `docs/STRATEGY.md` — settled public strategy (Boss Incubator; only 100 dealers worldwide).
+- `STATUS.md` — Grok ↔ Muse coordination board.
+- Roles (2026-12-06): MZ is the founder and makes final decisions. Grok owns execution (website, outreach sending, Shopify). Muse is marketing plus sales and promotion (dealer replies, invitation image, forum posts, background checks).
 - `index.html` — mobile-first website prototype for MagSnap.
 - `assets/site/` — real product photos, hero images, frame renders, and ecosystem icons.
 - `most-wanted/` — the Most Wanted list: the gear the open platform still needs.

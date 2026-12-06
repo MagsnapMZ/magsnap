@@ -1,3 +1,5 @@
+> **2026-12-06 note:** This playbook is a historical research note from 2026-12-03. Dealer and sample lines in section D are outdated. Current public strategy: [docs/STRATEGY.md](../STRATEGY.md).
+
 # MagSnap 可试套路库（2026-12-03）
 
 来源：18 家眼镜品牌 0→1 调研报告 + MagSnap 实际（风筝冲浪滩头、高价定位、磁吸平台）。MZ 定：合适的都准备好，过程中继续试。每条标了先试顺序。

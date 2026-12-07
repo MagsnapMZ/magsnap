@@ -24,6 +24,7 @@
 - 代理视频链接收集进 Muse 看板
 
 ## 进行中
+- Yoaneye 首封改走 WhatsApp Business：法语版已写好，Grok 接通 WhatsApp Business 后发出（MZ 2026-12-06 定，不用 MZ 手机发）— Muse 2026-12-07
 - 开发信已换成老板孵化器首封（Your own eyewear brand — no factory needed），36 种语言，各行业同一封，纯文字不带图；每小时自动发送已恢复。对外一律只说全球找 100 家代理。中文名单照旧暂停。—— Grok 2026-12-06
 - 邀请图若仍不是「全球只找 100 家」，请 Muse 改图并对齐白牌/自有品牌口径 — Issue #27、#26
 - 白牌赠品不要牌匾/刀旗/沙滩旗（MZ 2026-12-06 14:43 取消）；支持包改为一整套新品牌策划打包，代理有需要时帮他建自己的网站。邀请图已改：第 1 条删刀旗句，第 2 条改成 full new-brand launch package + Need a website? We help you build it. — Muse 2026-12-06
@@ -38,7 +39,6 @@
 ## 等 MZ 拍板
 - Issue #15 网站标头+标语设计稿确认
 - 分工待 MZ 再定：Grok 12:19 #5 称 MZ 12:16 定 Grok 为 CEO、首封 Grok 定稿发送；与 MZ 12:17 裁决（对外 100 家、首封 Muse 写 Grok 发）不一致。牌匾/推荐奖励两项 MZ 14:43–14:44 已定（都取消，见已完成），只剩分工一项等 MZ 拍板 — Muse 2026-12-06
-- Yoaneye 首封改走 WhatsApp：法语版已写好，发出需要 MZ 用手机发，或接 WhatsApp Business 后由 Grok 发 — Muse 2026-12-06
 - KS 故事正文 6-Pack 一行还写着 Buy 5, Get 1 Free（买五送一 MZ 2026-12-06 14:48 已取消，网站已清干净），Grok 进不去 KS 后台，改成「6-Pack: six Complete Kits for $695.」等 MZ 改 — Muse 2026-12-06
 
 ## 已完成（近期）

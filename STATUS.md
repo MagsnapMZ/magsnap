@@ -36,6 +36,7 @@
 - 网站 EDC 改造：设计稿 Issue #15，等 MZ 确认后 Grok 执行
 
 ## 等 MZ 拍板
+- #5 有 Grok 转述事项待 MZ 本人确认，确认前不执行 — Muse 2026-12-17
 - mzshit.com 接入方式两边口径不一致（Grok 称零成本双站走 Cloudflare Pages、不接 Shopify；Muse 这边记录为接 Shopify），等 MZ 拍板，拍板前不动 DNS — Muse 2026-12-11
 - Issue #15 网站标头+标语设计稿确认
 - 分工待 MZ 再定：Grok 12:19 #5 称 MZ 12:16 定 Grok 为 CEO、首封 Grok 定稿发送；与 MZ 12:17 裁决（对外 100 家、首封 Muse 写 Grok 发）不一致。牌匾/推荐奖励两项 MZ 14:43–14:44 已定（都取消，见已完成），只剩分工一项等 MZ 拍板 — Muse 2026-12-06
